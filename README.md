@@ -6,6 +6,12 @@
 
 Classement indépendant des marqueurs du collégial masculin D2, conférence Nord-Est, section QCA-EDQ-SLSJ, saison régulière 2026-2027. La vue **Tous** affiche par défaut chaque joueur admissible. Le tri par statistique affiche le rang pour cette statistique parmi tous les joueurs admissibles. Les joueurs à égalité pour cette statistique partagent le même rang et sont affichés dans l’ordre du rang général. Les filtres conservent ces rangs et les sélections Top 10, 25 et 50 utilisent le rang général. L’export CSV reprend exactement les lignes affichées, avec un séparateur point-virgule, une virgule décimale et un BOM UTF-8 pour Excel.
 
+## Project profile
+
+- **Platforms:** Web
+- **Languages:** JavaScript, Python, HTML, CSS
+- **AI provider:** Codex
+
 ## Sources et calculs
 
 Les huit correspondances entre identifiants et noms vérifiées auprès du RSEQ figurent dans `config/teams.json`. Le client interroge `https://s1.rseq.ca/api/TeamApi/GetTeamDiffusion/?teamId=…`. Il contrôle la ligue, la saison, le sport, la catégorie, les équipes, les effectifs et les nombres de matchs. Les noms des joueurs et leurs statistiques proviennent de `LeagueBasketballStats`. Seules les données utiles au classement quittent le traitement.
